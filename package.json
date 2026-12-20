@@ -1,0 +1,37 @@
+{
+  "name": "pdf-metadata-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI and library to audit hidden PDF /Info dictionary fields, XMP XML metadata streams, incremental %%EOF save revisions, annotations, and embedded files before sharing.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "pdf-metadata-audit": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "pdf",
+    "metadata",
+    "xmp",
+    "privacy",
+    "sanitization",
+    "forensics",
+    "legal-tech",
+    "eof",
+    "compliance"
+  ],
+  "author": "PDFFields <ezra@pdffields.com>",
+  "homepage": "https://www.pdffields.com/remove-pdf-metadata",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pdffields/pdf-metadata-audit.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
